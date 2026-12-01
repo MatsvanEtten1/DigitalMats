@@ -1,5 +1,33 @@
 # Learning log
 
+## 1-12-2026
+
+Vandaag heb ik een formulier op mijn pagina gemaakt volgens het practicum, ik wist al een beetje hoe dit moest omdat ik ook een form had gemaakt voor mijn light en dark mode. Nu begrijp ik het nog beter en weet ik ook hoe ik het kan stylen. Ik wist bijvoorbeeld ook niet dat je valid en invalid states makkelijk kan stylen in CSS, dit heb ik dus ook toegepast.
+![formulier](images/huiswerk/Formulier.png)
+
+Ook heb ik de video's bekeken en de artikels gelezen.
+
+## 30-11-2026
+
+In de les vandaag heb ik samen met norwin onderzoek gedaan naar 2 websites en hoe zij gebruik maken van cookies. Hieruit hebben we gehaald dat het op verschillende manieren kan en dat sommige duidelijk zijn dan andere van wat er met je gegevens gebeurt. Bij 1 site konden we zelfs niet eens een video kijken als we de cookies weigerde, dit vonden wij bizar.
+
+![Cookies onderzoek 1](images/huiswerk/CookiesOnderzoek1.JPG)
+![Cookies onderzoek 2](images/huiswerk/CookiesOnderzoek2.JPG)
+
+### checkout
+
+1. Een element die een groot deel van de website selecteert zoals bijvoorbeeld header of section.
+2. Elke header is een bepaalde grootte/stijl voor titels op een pagina.
+3. Dit wist ik al, ik klik meestal om minimale of alleen essentiële cookies.
+
+## 27-11-2026
+
+In de les hebben we vandaag meerdere opdrachten gedaan en hebben we ook een zelfevaluatie ingevuld.
+
+![zelfevaluatie1](images/huiswerk/zelfevaluatie1.JPG)
+![zelfevaluatie2](images/huiswerk/zelfevaluatie2.JPG)
+![zelfevaluatie3](images/huiswerk/zelfevaluatie3.JPG)
+
 ## 25-11-2026
 
 Vandaag ben ik begonnen met het toevoegen van de rest van de reizen, ik heb nu 4 reizen. Vervolgens ben ik begonnen met het maken van een light en dark versie, hiervoor heb ik bedacht dat ik voor de light versie lichte kleuren van de fotos gebruik voor de achtergrond en donkere kleuren uit de fotos voor de dark versie. Hiervoor heb ik gebruik gemaakt van wat ik heb geleerd uit het practicum over light and dark. Vervolgens heb ik de header titel aangepast en het gestyled met css.

@@ -39,10 +39,28 @@ html {
   --griekenlandcolor: #7f9ead;
   --ibizacolor: #c97855;
 
+  --bg-invalid: lightcoral;
+  --bg-valid: #7f9ead;
+  --highlight-valid: paleturquoise;
+  --highlight-invalid: deeppink;
+
   background-color: var(--backgroundcolor);
   color: var(--tekstcolor);
 
   scroll-behavior: smooth;
+
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
 }
 
 html:has(#auto-mode:checked) {
@@ -353,4 +371,83 @@ main {
   100% {
     opacity: 0;
   }
+}
+
+/* Formulier */
+
+.form2 {
+  max-width: 30em;
+}
+
+.form2 label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+.form2 label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+.form2 textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: darkblue;
+}
+
+.form2 input,
+.form2 textarea {
+  font: inherit;
+  border: 2px solid palevioletred;
+}
+
+.form2 fieldset {
+  border: none;
+  padding: 1em;
+
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+  border: 2px solid palevioletred;
+}
+
+.form2 legend {
+  background: inherit;
+  width: 100%;
+  margin: 0;
+  padding: 0.5em;
+  font-weight: bold;
+  border: 2px solid palevioletred;
+  border-bottom: none;
+}
+
+.form2 input:valid:focus,
+textarea:valid:focus,
+button:valid:focus {
+  outline: 0.1em solid var(--highlight-valid);
+  outline-offset: 0.1em;
+}
+
+.form2 input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.1em solid var(--highlight-valid);
+  outline-offset: 0.1em;
+}
+
+.form2 input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+.form2 fieldset:valid {
+  background: var(--bg-valid);
+}
+
+.form2 button {
+  background: palevioletred;
+  border-radius: 0.5em;
+  color: white;
+  padding: 1em 2em;
 }

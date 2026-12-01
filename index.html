@@ -243,6 +243,43 @@
           </li>
         </ul>
       </section>
+
+      <form
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        class="form2"
+      >
+        <input
+          type="hidden"
+          name="access_key"
+          value="acdd55f8-05e2-4789-8250-31a0320cf21b"
+        />
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label>
+            Naam
+            <input type="text" name="naam" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="mail" required />
+          </label>
+          <label>
+            berichtje
+            <textarea name="bericht" required></textarea>
+          </label>
+          <label>
+            <input type="checkbox" required /> Ik ga er mee akkoord dat je al
+            mijn gegevens deelt met wie je ook maar wil voor welke prijs dan
+            ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked required /> Ik heb datgene dat
+            hierboven staat bij volle bewustzijn gelezen.
+          </label>
+          <button>Versturen</button>
+        </fieldset>
+      </form>
     </main>
 
     <footer></footer>
