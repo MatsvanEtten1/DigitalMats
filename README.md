@@ -4,6 +4,13 @@
 
 Vandaag heb ik het practica over grids gedaan. Dit vond ik erg handig omdat ik de Area grids veel makkelijker vind in te delen dan individueel per element de positie in de grid neer te zetten.
 
+Ook heb ik mijn website beter laten werken op de mobiele versie, zoals hieronder te zien is schaalde de website nog niet helemaal goed naar een kleiner scherm:
+![Voor mobiele aanpassingen](images/huiswerk/BeforeMobile.PNG)
+
+Vervolgens heb ik voor mijn kolommen minmax() gebruikt omdat ik dit zag langskomen in het practica vandaag, dit zorgt ervoor dat de kolommen ook kleiner mogen worden dan de content erin. Toen had ik het probleem dat mijn teksten van de reis rolletjes uitstaken, dit heb ik opgelost met een clamp() functie, hiermee kan je de tekst schalen aan de hand van de grootte van het scherm. Zie nieuwe versie hieronder.
+
+![Na mobiele aanpassingen](images/huiswerk/AfterMobile.PNG)
+
 ## 2-12-2026
 
 Vandaag in de les hebben we gekeken naar toegankelijkheid van websites. We hebben dark patterns onderzocht, screenreaders gebruikt en we moesten een spiekbrief maken van de shortcuts voor de reader.
