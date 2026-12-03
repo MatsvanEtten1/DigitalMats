@@ -1,5 +1,21 @@
 # Learning log
 
+## 3-12-2026
+
+Vandaag heb ik het practica over grids gedaan. Dit vond ik erg handig omdat ik de Area grids veel makkelijker vind in te delen dan individueel per element de positie in de grid neer te zetten.
+
+## 2-12-2026
+
+Vandaag in de les hebben we gekeken naar toegankelijkheid van websites. We hebben dark patterns onderzocht, screenreaders gebruikt en we moesten een spiekbrief maken van de shortcuts voor de reader.
+
+![Spiekbriedje voor screenreader](images/huiswerk/SpiekbriefReader.JPG)
+
+### checkout
+
+1. Een wireflow is een combinatie van een flowchart en een wirerame, dit zorgt ervoor dat je de stappen van een bepaalde taak op een website kan zien maar echt op een visuele manier in de vorm van een schets van de pagina's.
+
+2. Dark UX patterns zijn bepaalde elementen op een website die je proberen te verleiden of overhalen om iets te doen. Bijvoorbeeld fake urgency waar een timer bij staat om bijvoorbeeld korting te krijgen. Fake scarcity geven ze aan dat een product bijna op is ookal is dat niet zo. confirmshaming waar je mensen slecht laat voelen als ze iets annuleren.
+
 ## 1-12-2026
 
 Vandaag heb ik een formulier op mijn pagina gemaakt volgens het practicum, ik wist al een beetje hoe dit moest omdat ik ook een form had gemaakt voor mijn light en dark mode. Nu begrijp ik het nog beter en weet ik ook hoe ik het kan stylen. Ik wist bijvoorbeeld ook niet dat je valid en invalid states makkelijk kan stylen in CSS, dit heb ik dus ook toegepast.

@@ -233,7 +233,7 @@ main {
   list-style: none;
 
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
   color: black;
   align-items: start;
@@ -295,7 +295,7 @@ main {
 
 .reisrol h3 {
   font-family: "Stint Ultra Expanded", serif;
-  font-size: 2rem;
+  font-size: clamp(0.9rem, 3.5vw, 2rem);
   margin: 1rem 0;
 }
 
