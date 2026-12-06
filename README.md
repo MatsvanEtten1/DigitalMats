@@ -1,5 +1,20 @@
 # Learning log
 
+## 6-12-2026
+
+Vandaag ben ik aan de slag gegaan met een redesign van mijn header, zoals ik gehoord had in het feedback. Ik ben mijn echte camera erbij gaan pakken om te kijken of er iets is dat ik kan toevoegen aan mijn website. Toen kwam ik op het idee om de zoeker te maken als header. Deze heeft unieke details die wel iets kunnen toevoegen aan het ontwerp.
+Toen ben ik in HTML en CSS aan de slag gegaan om dit te maken. Eigenlijk lukte alles al best snel, ik zat alleen een beetje vast met hoe ik de lijntjes in de hoekjes ga doen. Ik had wel al bedacht dat dit met gradients kon netzoals mijn filmrol maar wist nog niet helemaal goed hoe ik dit zou doen. Ik heb dus met behulp van ChatGPT de hoekjes gemaakt en heb het ook laten uitleggen zodat ik het begrijp.
+
+In mijn feedback van Barabara moest ik ook nog even kijken naar de fonts, ik heb besloten om 3 fonts te gebruiken, Stint ultra voor de filmrolletjes, Georgia voor de titels omdat ze een old school maar elegante uitstraling hebben en Courier New voor de kleinere teksten omdat dit een beetje het technische lettertype na bootst van een camera.
+
+De zoeker heeft ook een dark mode.
+
+![Nieuw ontwerp header](images/huiswerk/HeaderNew.png)
+
+## 4-12-2026
+
+Vandaag heb ik in de les met Barbara en Vasilis gesproken over mijn voortgang, ik heb van Barbara handig feedback gekgren over mijn design en hoe ik het kan verbeteren. Vasilis heeft mij tips gegeven over mijn css en html en heeft mij geholpen met het oplossen van een probleempje dat ik had.
+
 ## 3-12-2026
 
 Vandaag heb ik het practica over grids gedaan. Dit vond ik erg handig omdat ik de Area grids veel makkelijker vind in te delen dan individueel per element de positie in de grid neer te zetten.
