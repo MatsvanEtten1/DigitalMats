@@ -30,7 +30,7 @@
 html {
   color-scheme: light;
 
-  --backgroundcolor: light-dark(181818, #181818);
+  --backgroundcolor: light-dark(#f5f2e8, #181818);
   --headercolor: light-dark(#181818, #f5f2e8);
   --headertekst: light-dark(#f5f2e8, #181818);
   --tekstcolor: light-dark(#181818, #f5f2e8);
@@ -90,6 +90,16 @@ img {
   max-width: 100%;
 }
 
+::selection {
+  background: deeppink;
+  color: white;
+}
+
+:focus-visible {
+  outline: 0.2rem solid deeppink;
+  outline-offset: 0.3rem;
+}
+
 body {
   font-family: "Comic Relief", system-ui;
 }
@@ -128,7 +138,7 @@ header {
 
 .viewfinder {
   display: grid;
-  justify-content: center;
+  justify-items: center;
   align-content: center;
   gap: 1rem;
   min-height: 10rem;
@@ -177,6 +187,30 @@ header {
     0.2rem 90%;
 }
 
+.camerabalk a {
+  justify-self: start;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.8rem;
+
+  color: var(--headertekst);
+  text-decoration: none;
+  border: 0.1rem solid var(--headertekst);
+  border-radius: 0.2rem;
+  padding: 0.5rem;
+}
+
+.camerabalk a:hover {
+  background-color: var(--headertekst);
+  color: var(--headercolor);
+}
+
+.camerabalk {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
 .camerainstellingen {
   font-family: "Courier New", Courier, monospace;
   align-self: flex-end;
@@ -197,7 +231,7 @@ header form {
   display: flex;
   gap: 0.5rem;
 
-  background-color: var(--backgroundcolor);
+  border: 0.1em solid var(--headertekst);
   border-radius: 2rem;
   padding: 0.5rem;
 
@@ -205,8 +239,23 @@ header form {
 }
 
 header label {
+  display: flex;
+  justify-content: center;
   padding: 0.5rem 1rem;
   cursor: pointer;
+  border-radius: 2em;
+}
+
+header input[type="radio"] {
+  appearance: none;
+  width: 0;
+  margin: 0;
+  height: 0;
+}
+
+header label:has(input:checked) {
+  background-color: var(--headertekst);
+  color: var(--headercolor);
 }
 
 /**************************
@@ -455,7 +504,14 @@ main {
 /* Formulier */
 
 .form2 {
+  width: 90%;
   max-width: 30em;
+  font-family: "Courier New", Courier, monospace;
+  border-radius: 0.4rem;
+  padding: 2rem;
+
+  background-color: var(--headercolor);
+  color: var(--headertekst);
 }
 
 .form2 label {
@@ -479,16 +535,14 @@ main {
 .form2 input,
 .form2 textarea {
   font: inherit;
-  border: 2px solid palevioletred;
+  border: 4px solid gray;
 }
 
 .form2 fieldset {
   border: none;
-  padding: 1em;
+  gap: 1.5rem;
 
-  background: var(--bg-invalid);
   margin-block-end: 1em;
-  border: 2px solid palevioletred;
 }
 
 .form2 legend {
@@ -497,36 +551,26 @@ main {
   margin: 0;
   padding: 0.5em;
   font-weight: bold;
-  border: 2px solid palevioletred;
-  border-bottom: none;
-}
-
-.form2 input:valid:focus,
-textarea:valid:focus,
-button:valid:focus {
-  outline: 0.1em solid var(--highlight-valid);
-  outline-offset: 0.1em;
-}
-
-.form2 input:hover,
-textarea:hover,
-button:hover {
-  outline: 0.1em solid var(--highlight-valid);
-  outline-offset: 0.1em;
-}
-
-.form2 input:valid,
-textarea:valid {
-  border: 1px solid var(--highlight-valid);
-}
-
-.form2 fieldset:valid {
-  background: var(--bg-valid);
 }
 
 .form2 button {
-  background: palevioletred;
-  border-radius: 0.5em;
-  color: white;
-  padding: 1em 2em;
+  font: inherit;
+  font-weight: bold;
+
+  background-color: var(--headertekst);
+  color: var(--headercolor);
+  border: none;
+  border-radius: 0.2rem;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+.form2 input:invalid,
+.form2 textarea:invalid {
+  border-color: lightcoral;
+}
+
+.form2 input:valid,
+.form2 textarea:valid {
+  border-color: var(--portugalcolor);
 }

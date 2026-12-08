@@ -1,5 +1,29 @@
 # Learning log
 
+## 8-12-2026
+
+Vandaag heb ik al veel van de verbeterpunten toegepast op mijn pagina. Ik heb mijn focusstate aangepast, light en dark mode groter gemaakt, alts toegevoegd aan elke foto, de kleur van tekst selecteren aangepast, mijn form onderaan het scherm gestyled op basis van de rest met een passende contact knop bovenaan en het lang atribuut toegevoegd bij engelse woorden.
+![grotere light en dark mode knoppen en contact knop](images/huiswerk/viewfinderNew.png)
+![Nieuw formulier gestyled](images/huiswerk/FormulierNew.png)
+
+## 7-12-2026
+
+Samen met Plamedie hebben we elkaars website getest en bekeken op toegankelijkheid. Als eerste hebben we de screenreader gebruikt, dit werkte bij ons beide goed. Ook het contrast op beide websites is goed. Als laatste keken we naar navigatie met het toetsenbord, dit werkte bij plamedie al perfect en bij mij werkte het wel ik moet alleen mijn focus states beter maken omdat het een beetje lastig te zien is.
+
+Ook hebben we samen de WCAG checklist doorlopen. Hieruit haal ik een aantal verbeterpunten:
+
+1. Ik moet bij sommige engelse woorden het lang attribuut toepassen.
+2. Mijn focus state is niet zichtbaar genoeg.
+3. Light en dark mode buttons groter.
+4. Alts toevoegen aan elke foto.
+5. Skip link toevoegen.
+6. Custom selectie kleur toevoegen.
+
+Daarnaast heb ik zelf nog dingen die ik wil aanpassen:
+
+1. form onderaan de pagina met knop bovenin.
+2. Titels van landen stylen.
+
 ## 6-12-2026
 
 Vandaag ben ik aan de slag gegaan met een redesign van mijn header, zoals ik gehoord had in het feedback. Ik ben mijn echte camera erbij gaan pakken om te kijken of er iets is dat ik kan toevoegen aan mijn website. Toen kwam ik op het idee om de zoeker te maken als header. Deze heeft unieke details die wel iets kunnen toevoegen aan het ontwerp.
