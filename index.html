@@ -13,6 +13,7 @@
     <script data-page="matsvanetten.nl" src="./scripts/main.js" defer></script>
   </head>
   <body>
+    <a class="skip" href="#main">Direct naar de inhoud</a>
     <header>
       <div class="camerabalk">
         <a href="#contact">Contact</a>
@@ -26,7 +27,13 @@
 
       <form>
         <label for="auto-mode">
-          <input type="radio" id="auto-mode" name="color-theme" value="auto" />
+          <input
+            type="radio"
+            id="auto-mode"
+            name="color-theme"
+            value="auto"
+            checked
+          />
           Auto
         </label>
 
@@ -36,7 +43,6 @@
             id="light-mode"
             name="color-theme"
             value="light"
-            checked
           />
           Light
         </label>
@@ -102,7 +108,7 @@
       </section>
 
       <section class="reis" id="madeira">
-        <h2>Madeira</h2>
+        <h2 aria-label="Fotos van madeira">Madeira</h2>
 
         <ul class="filmrol">
           <li style="--fotokleur: light-dark(#5f7d06, #6a8981)">
@@ -187,7 +193,7 @@
       </section>
 
       <section class="reis" id="portugal">
-        <h2>Portugal</h2>
+        <h2 aria-label="Fotos van Portugal">Portugal</h2>
 
         <ul class="filmrol">
           <li style="--fotokleur: light-dark(#477048, #1c4315)">
@@ -278,7 +284,7 @@
       </section>
 
       <section class="reis" id="griekenland">
-        <h2>Griekenland</h2>
+        <h2 aria-label="Fotos van Griekenland">Griekenland</h2>
 
         <ul class="filmrol">
           <li style="--fotokleur: light-dark(#8fa131, #091807)">
@@ -327,7 +333,7 @@
       </section>
 
       <section class="reis" id="ibiza">
-        <h2>Ibiza</h2>
+        <h2 aria-label="Fotos van Ibiza">Ibiza</h2>
 
         <ul class="filmrol">
           <li style="--fotokleur: light-dark(#acb7b6, #192e21)">
@@ -402,14 +408,18 @@
             <textarea name="bericht" required></textarea>
           </label>
           <label>
-            <input type="checkbox" required /> Ik ga er mee akkoord dat je al
-            mijn gegevens deelt met wie je ook maar wil voor welke prijs dan
-            ook, voor altijd.
+            <input type="checkbox" required /> Ik begrijp dat mijn naam,
+            e-mailadres en bericht worden gebruikt om mijn bericht te
+            beantwoorden.
           </label>
           <label>
-            <input type="checkbox" checked required /> Ik heb datgene dat
-            hierboven staat bij volle bewustzijn gelezen.
+            <input type="checkbox" required /> Ik heb de privacyverklaring
+            gelezen en begrijp hoe mijn persoonsgegevens worden verwerkt.
           </label>
+          <p>
+            Meer informatie:
+            <a href="https://web3forms.com/privacy">privacyverklaring</a>
+          </p>
           <button>Versturen</button>
         </fieldset>
       </form>

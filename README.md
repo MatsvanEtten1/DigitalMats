@@ -1,5 +1,17 @@
 # Learning log
 
+## 10-12-2026
+
+Vandaag ben ik mijn website weer verder gaan verbeteren. Ik ben begonnen met het maken van een simpele skiplink, deze is verstopt normaalgesproken totdat je in screenreader modus gaat. Als je deze inklikt met het toetsenbord dan springt de pagina direct naar de main content. Vervolgens ben ik de titels boven de filmrollen gaan stylen, ik heb besloten dit in dezelfde kleur te doen als de filmrol doosjes bovenin zodat het duidelijk is welke bij welke hoort.
+
+![Filmrol Titels gestyled](images/huiswerk/FilmRolTitels.png)
+
+Vervolgens heb ik alle max-widths aangepast naar min-widthst zoals we het moeten doen.
+
+Ik had aan het einde van de vorige sprint feedback gekregen van Barbara dat ik misschien iets kan doen dat als ik klik op de foto's er iets van mijn alt tekst in beeld komt. Maar ik had ook van Vasilis gehoord dat ik iets minder eigen dingen en technieken moet toevoegen en vooral alleen de dingen uit de deepdives. Hierdoor heb ik in de les van woensdag met Barbara afgesproken dat ik nog even wacht met het maken van dat onderdeel totdat we er misschien wat meer uitleg over krijgen in de lessen.
+
+Voor de rest heb ik een privacyverklaring toegevoegd aan mijn formulier en heb ik volgensmij alle toegankelijke elementen toegevoegd. Mijn checklist van aanpassingen heb ik ook afgerond.
+
 ## 8-12-2026
 
 Vandaag heb ik al veel van de verbeterpunten toegepast op mijn pagina. Ik heb mijn focusstate aangepast, light en dark mode groter gemaakt, alts toegevoegd aan elke foto, de kleur van tekst selecteren aangepast, mijn form onderaan het scherm gestyled op basis van de rest met een passende contact knop bovenaan en het lang atribuut toegevoegd bij engelse woorden.

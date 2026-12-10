@@ -29,11 +29,8 @@
 
 html {
   color-scheme: light;
-
   --backgroundcolor: light-dark(#f5f2e8, #181818);
-  --headercolor: light-dark(#181818, #f5f2e8);
-  --headertekst: light-dark(#f5f2e8, #181818);
-  --tekstcolor: light-dark(#181818, #f5f2e8);
+  --textcolor: light-dark(#181818, #f5f2e8);
 
   --madeiracolor: #e5ac43;
   --portugalcolor: #9fb5a6;
@@ -44,6 +41,9 @@ html {
   --bg-valid: #7f9ead;
   --highlight-valid: paleturquoise;
   --highlight-invalid: deeppink;
+
+  --formbackgroundcolor: light-dark(#181818, #f5f2e8);
+  --formtextcolor: light-dark(#f5f2e8, #181818);
 
   background-color: var(--backgroundcolor);
   color: var(--tekstcolor);
@@ -80,6 +80,21 @@ html:has(#dark-mode:checked) {
 * MARK: Algemene Styling
 **************************/
 
+.skip {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip:focus {
+  position: static;
+  width: auto;
+  height: auto;
+}
+
 *,
 *::after,
 *::before {
@@ -109,8 +124,8 @@ body {
 **************************/
 
 header {
-  background-color: var(--headercolor);
-  color: var(--headertekst);
+  background-color: var(--backgroundcolor);
+  color: var(--textcolor);
 
   display: flex;
   flex-direction: column;
@@ -131,7 +146,7 @@ header {
     width: 85%;
   }
 
-  @media (min-width: 70rem) {
+  @media (min-width: 80rem) {
     width: 70%;
   }
 }
@@ -149,27 +164,27 @@ header {
   background-image:
     linear-gradient(
       to right,
-      var(--headertekst) 0 10%,
+      var(--textcolor) 0 10%,
       transparent 10% 90%,
-      var(--headertekst) 90% 100%
+      var(--textcolor) 90% 100%
     ),
     linear-gradient(
       to right,
-      var(--headertekst) 0 10%,
+      var(--textcolor) 0 10%,
       transparent 10% 90%,
-      var(--headertekst) 90% 100%
+      var(--textcolor) 90% 100%
     ),
     linear-gradient(
       to bottom,
-      var(--headertekst) 0 10%,
+      var(--textcolor) 0 10%,
       transparent 10% 90%,
-      var(--headertekst) 90% 100%
+      var(--textcolor) 90% 100%
     ),
     linear-gradient(
       to bottom,
-      var(--headertekst) 0 10%,
+      var(--textcolor) 0 10%,
       transparent 10% 90%,
-      var(--headertekst) 90% 100%
+      var(--textcolor) 90% 100%
     );
 
   background-position:
@@ -192,16 +207,16 @@ header {
   font-family: "Courier New", Courier, monospace;
   font-size: 0.8rem;
 
-  color: var(--headertekst);
+  color: var(--textcolor);
   text-decoration: none;
-  border: 0.1rem solid var(--headertekst);
+  border: 0.1rem solid var(--textcolor);
   border-radius: 0.2rem;
   padding: 0.5rem;
 }
 
 .camerabalk a:hover {
-  background-color: var(--headertekst);
-  color: var(--headercolor);
+  background-color: var(--textcolor);
+  color: var(--backgroundcolor);
 }
 
 .camerabalk {
@@ -231,7 +246,7 @@ header form {
   display: flex;
   gap: 0.5rem;
 
-  border: 0.1em solid var(--headertekst);
+  border: 0.1em solid var(--textcolor);
   border-radius: 2rem;
   padding: 0.5rem;
 
@@ -254,8 +269,8 @@ header input[type="radio"] {
 }
 
 header label:has(input:checked) {
-  background-color: var(--headertekst);
-  color: var(--headercolor);
+  background-color: var(--textcolor);
+  color: var(--backgroundcolor);
 }
 
 /**************************
@@ -263,6 +278,8 @@ header label:has(input:checked) {
 **************************/
 
 footer {
+  background-color: var(--backgroundcolor);
+  color: var(--textcolor);
 }
 
 /**************************
@@ -275,6 +292,7 @@ main {
   align-items: center;
 
   background-color: var(--backgroundcolor);
+  color: var(--textcolor);
   isolation: isolate;
 }
 
@@ -286,7 +304,8 @@ main {
   padding: 3em 3em;
   list-style: none;
   gap: 2em;
-  width: 45%;
+  width: 90%;
+  margin-top: 0;
 
   /* de zwarte rand met witte gaatjes */
 
@@ -314,38 +333,32 @@ main {
 
   /* Andere groottes en positites voor mobile versie */
 
-  @media (max-width: 40rem) {
-    width: 90%;
-    padding: 2em 2em;
-
-    background-position:
-      left 0.5rem top,
-      right 0.5rem top;
-
-    background-size: 0.8rem 100%;
+  @media (min-width: 40rem) {
+    width: 70%;
   }
 
-  @media (max-width: 70rem) {
-    width: 70%;
-    padding: 2em 2em;
+  @media (min-width: 80rem) {
+    width: 45%;
+    padding: 3em;
 
     background-position:
-      left 0.5rem top,
-      right 0.5rem top;
+      right 1rem top,
+      left 1rem top;
 
-    background-size: 0.8rem 100%;
+    background-size: 1rem 100%;
   }
 }
 
 .reisoverzicht {
-  width: 45%;
+  width: 90%;
+  margin-bottom: 5rem;
 
-  @media (max-width: 70rem) {
+  @media (min-width: 40rem) {
     width: 70%;
   }
 
-  @media (max-width: 40rem) {
-    width: 90%;
+  @media (min-width: 80rem) {
+    width: 45%;
   }
 
   margin-bottom: 5rem;
@@ -452,10 +465,40 @@ main {
 }
 
 .reis h2 {
-  font-family: "Stint Ultra Expanded, serif";
+  font-family: "Stint Ultra Expanded", serif;
   font-size: 3rem;
   margin: 0;
   text-align: center;
+  color: #181818;
+
+  padding: 1rem;
+  width: 90%;
+
+  border-radius: 0.5rem 0.5rem 0 0;
+
+  @media (min-width: 40rem) {
+    width: 70%;
+  }
+
+  @media (min-width: 80rem) {
+    width: 45%;
+  }
+}
+
+#madeira h2 {
+  background-color: var(--madeiracolor);
+}
+
+#portugal h2 {
+  background-color: var(--portugalcolor);
+}
+
+#griekenland h2 {
+  background-color: var(--griekenlandcolor);
+}
+
+#ibiza h2 {
+  background-color: var(--ibizacolor);
 }
 
 /**************************
@@ -474,7 +517,7 @@ main {
 
   opacity: 0;
 
-  animation: fotokleur 1ms linear both;
+  animation: fotokleur 1ms linear none;
   animation-timeline: --foto;
   animation-range: cover;
 }
@@ -509,9 +552,15 @@ main {
   font-family: "Courier New", Courier, monospace;
   border-radius: 0.4rem;
   padding: 2rem;
+  margin-bottom: 2rem;
 
-  background-color: var(--headercolor);
-  color: var(--headertekst);
+  background-color: var(--formbackgroundcolor);
+  color: var(--formtextcolor);
+}
+
+.form2 legend {
+  font-family: inherit;
+  font-size: 1.2rem;
 }
 
 .form2 label {
@@ -523,6 +572,11 @@ main {
 .form2 label:has(input[type="checkbox"]) {
   display: flex;
   align-items: baseline;
+  cursor: pointer;
+}
+
+.form2 input[type="checkbox"] {
+  cursor: pointer;
 }
 
 .form2 textarea {
@@ -553,12 +607,20 @@ main {
   font-weight: bold;
 }
 
+.form2 a {
+  color: var(--formtextcolor);
+}
+
+.form a:hover {
+  color: var(--portugalcolor);
+}
+
 .form2 button {
   font: inherit;
   font-weight: bold;
 
-  background-color: var(--headertekst);
-  color: var(--headercolor);
+  background-color: var(--backgroundcolor);
+  color: var(--textcolor);
   border: none;
   border-radius: 0.2rem;
   padding: 1rem;
